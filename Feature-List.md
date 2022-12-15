@@ -24,7 +24,11 @@ Home, a Zillow clone, is a tech real-estate marketplace that allows users to bro
 - Logged-in users could uncheck the "favorite" mark and remove an object from the "favorite listings" page
 
 ### 5. Map (1/09/2023, 2 days)
+- All listings will be available on the Google map
+- A user can click on a pin to open listings' details
 
 ### 6. Search (1/11/2023, 2 days)
+- All users can use the search bar to find a property by filters
+- Filters will include parameters like location, price, size, etc.
 
 ### 7. Production README (1/13/2023, 0.5 days)
