@@ -1,6 +1,6 @@
 # Postgres Database Schema
 
-## users
+## Users
 
 | **column name** | **data type** | **details**               |
 |-----------------|---------------|---------------------------|
@@ -17,3 +17,27 @@
 - index on session_token, unique: true
 - has_many favorites
 - has_many listings
+
+## Listings
+
+| **column name** | **data type** | **details**                    |
+|-----------------|---------------|--------------------------------|
+| id              | bigint        | not null, primary key          |
+| owner_id        | integer       | not null, indexed, foreign key |
+| status          | string        | not null                       |
+| deal_type       | string        | not null                       |
+| description     | string        | not null                       |
+| zip             | varchar(5)    | not null                       |
+| state           | string        | not null                       |
+| city            | string        | not null                       |
+| address         | string        | not null                       |
+| bedroom         | integer       | not null                       |
+| bathroom        | integer       | not null                       |
+| size            | integer       | not null                       |
+| year_built      | integer       | not null                       |
+| created_at      | datetime      | not null                       |
+| updated_at      | datetime      | not null                       |
+
+- **owner_id** references **users**
+- index on **owner_id**
+- belongs_to **owner**
