@@ -5,7 +5,7 @@
 [Home Live]()
 
 * [Feature List](Feature-list)
-* Schema
+* [Schema](Listings)
 * Sample State
 * Frontend routes and components
 * Backend routes
