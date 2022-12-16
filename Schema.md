@@ -41,3 +41,19 @@
 - **owner_id** references **users**
 - index on **owner_id**
 - belongs_to **owner**
+
+## Favorites
+
+| **column name** | **data type** | **details**                    |
+|-----------------|---------------|--------------------------------|
+| id              | bigint        | not null, primary key          |
+| owner_id        | bigint        | not null, indexed, foreign key |
+| listings_id     | integer       | not null, indexed, foreign key |
+| created_at      | datetime      | not null                       |
+| updated_at      | datetime      | not null                       |
+
+- **owner_id** references **users**
+- **listings_id** references **listings**
+- index on [:owner_id, :listings_id], unique: true
+- belongs_to owner
+- belongs_to listings
