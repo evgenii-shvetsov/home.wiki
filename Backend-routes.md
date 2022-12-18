@@ -22,7 +22,7 @@
 - ```PATCH /api/listings/:id``` - edit a listing
 - ```DELETE /api/listings/:id``` - remove a listing (change the status to "archive")
 
-# ```Favorites```
+### ```Favorites```
 - ```GET /api/users/:id/favorites``` - returns 'favorite' listings
 - ```POST /api/users/:id/favorites``` - mark a listing as favorite and add to 'favorites'
 - ```DELETE /api/users/:id/favorites``` - uncheck mark from a listing and remove from 'favorites' page
