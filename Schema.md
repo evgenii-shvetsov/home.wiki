@@ -35,6 +35,8 @@
 | bathroom        | integer       | not null                       |
 | size            | integer       | not null                       |
 | year_built      | integer       | not null                       |
+| price           | integer       | not null                       |
+| listing_type    | string        | not null                       |
 | created_at      | datetime      | not null                       |
 | updated_at      | datetime      | not null                       |
 
