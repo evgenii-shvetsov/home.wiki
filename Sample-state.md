@@ -12,8 +12,8 @@
                 "username": "bob",
                 "email": "bob@mail.com",  
             }
-        },
-                "listings": {
+          },
+          "listings": {
             1: {
                 "id": 1,
                 "owner_id": 1,
