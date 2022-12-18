@@ -9,3 +9,8 @@
 - ```GET /api/users/:id``` - view the user's page
 - ```POST /api/users``` - sign up a user
 - ```PATCH /api/users``` - update user's information
+
+### ```Session```
+- ```GET /api/session``` - restore session
+- ```POST /api/session``` - log in
+- ```DELETE /api/session``` - log out
