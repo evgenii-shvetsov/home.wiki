@@ -22,3 +22,12 @@
 
 
 ### Access to logged-in users
+
+* ```/myhome/account```
+   * ```User's Profile page```
+
+* ```/myhome/favorites```
+   * ```User's "favorite" listings page```
+
+* ```/myhome/yourhome```
+   * ```User's listings page ```
