@@ -1,6 +1,6 @@
 # Postgres Database Schema
 
-## Users
+## users
 
 | **column name** | **data type** | **details**               |
 |-----------------|---------------|---------------------------|
@@ -18,7 +18,7 @@
 - has_many favorites
 - has_many listings
 
-## Listings
+## listings
 
 | **column name** | **data type** | **details**                    |
 |-----------------|---------------|--------------------------------|
@@ -44,7 +44,7 @@
 - index on **owner_id**
 - belongs_to **owner**
 
-## Favorites
+## favorites
 
 | **column name** | **data type** | **details**                    |
 |-----------------|---------------|--------------------------------|
