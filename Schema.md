@@ -35,7 +35,7 @@
 | ```lon```          | float         | not null                       |
 | ```bedroom```      | integer       | not null                       |
 | ```bathroom```     | integer       | not null                       |
-| ```size```         | integer       | not null                       |
+| ```size```         | float         | not null                       |
 | ```year_built```   | integer       | not null                       |
 | ```price```        | integer       | not null                       |
 | ```listing_type``` | string        | not null                       |
