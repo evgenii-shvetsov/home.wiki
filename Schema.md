@@ -32,7 +32,7 @@
 | ```city```         | string        | not null                       |
 | ```address```      | string        | not null                       |
 | ```lat```          | float         | not null                       |
-| ```lon```          | float         | not null                       |
+| ```lng```          | float         | not null                       |
 | ```bedroom```      | integer       | not null                       |
 | ```bathroom```     | integer       | not null                       |
 | ```size```         | float         | not null                       |
