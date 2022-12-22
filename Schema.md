@@ -26,7 +26,7 @@
 | ```owner_id```     | integer       | not null, indexed, foreign key |
 | ```status```       | string        | not null                       |
 | ```deal_type```    | string        | not null                       |
-| ```description```   | string        | not null                       |
+| ```description```   | text        | not null                       |
 | ```zip```          | integer       | not null                       |
 | ```state```        | string        | not null                       |
 | ```city```         | string        | not null                       |
