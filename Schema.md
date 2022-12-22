@@ -31,8 +31,8 @@
 | ```state```        | string        | not null                       |
 | ```city```         | string        | not null                       |
 | ```address```      | string        | not null                       |
-| ```latitude```     | float         | not null                       |
-| ```longitude```     | float         | not null                       |
+| ```lat```          | float         | not null                       |
+| ```lon```          | float         | not null                       |
 | ```bedroom```      | integer       | not null                       |
 | ```bathroom```     | integer       | not null                       |
 | ```size```         | integer       | not null                       |
