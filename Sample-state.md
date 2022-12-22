@@ -20,7 +20,7 @@
                 "status": "active",
                 "dealType": "for sale",
                 "description": "Great starter home in the Bayview neighboor with 3 beds and 1 bath on upper level - updated kitchen and bathroom, lower level consist one large family room and second bath.",
-                "zip": "94124",
+                "zip": 94124,
                 "state": "CA",
                 "city": "San Francisco",
                 "address": "1826 Keith St",
