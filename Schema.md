@@ -27,7 +27,7 @@
 | ```status```       | string        | not null                       |
 | ```deal_type```    | string        | not null                       |
 | ```description```   | string        | not null                       |
-| ```zip```          | varchar(5)    | not null                       |
+| ```zip```          | integer       | not null                       |
 | ```state```        | string        | not null                       |
 | ```city```         | string        | not null                       |
 | ```address```      | string        | not null                       |
