@@ -17,7 +17,7 @@
 * ```/listings/for_sale```
    * ```Page with listings for sale```
 
-* ```/listingdetails/:id```
+* ```/listings/:id```
    * ```Specific listing details page```
 
 
